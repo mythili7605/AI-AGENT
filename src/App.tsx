@@ -21,6 +21,27 @@ import remarkGfm from 'remark-gfm'
 import { Prism as SyntaxHighlighter } from 'react-syntax-highlighter'
 import { vscDarkPlus } from 'react-syntax-highlighter/dist/esm/styles/prism'
 
+interface SearchResult {
+    url: string;
+    title: string;
+    snippet: string;
+}
+
+interface Message {
+    id: string;
+    sender: 'user' | 'ai' | 'system';
+    text: string;
+    type?: 'text' | 'image' | 'search';
+    imageUrl?: string;
+    searchResult?: SearchResult[];
+}
+
+interface Chat {
+    id: string;
+    title: string;
+    messages: Message[];
+}
+
 function App() {
     const [chats, setChats] = useState<Chat[]>([
         {

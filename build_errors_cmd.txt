@@ -1,0 +1,12 @@
+
+> ai-agent@0.0.0 build
+> tsc -b && vite build
+
+src/App.tsx(25,40): error TS2304: Cannot find name 'Chat'.
+src/App.tsx(107,53): error TS7006: Parameter 'm' implicitly has an 'any' type.
+src/App.tsx(125,53): error TS7006: Parameter 'm' implicitly has an 'any' type.
+src/App.tsx(144,24): error TS2304: Cannot find name 'Message'.
+src/App.tsx(155,28): error TS2304: Cannot find name 'Chat'.
+src/App.tsx(327,54): error TS7006: Parameter 'msg' implicitly has an 'any' type.
+src/App.tsx(387,72): error TS7006: Parameter 'res' implicitly has an 'any' type.
+src/App.tsx(387,77): error TS7006: Parameter 'rIdx' implicitly has an 'any' type.
