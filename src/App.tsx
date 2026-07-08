@@ -108,7 +108,7 @@ function App() {
             const messages = currentChat ? currentChat.messages : [];
             const payload = [...messages.slice(0, -1), { sender: 'user', text: userMessage }];
 
-            const response = await fetch('http://localhost:3001/api/chat', {
+            const response = await fetch('/api/chat', {
                 method: 'POST',
                 headers: { 'Content-Type': 'application/json' },
                 body: JSON.stringify({ messages: payload, apiKey })
